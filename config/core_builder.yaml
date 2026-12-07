@@ -1,22 +1,6 @@
 core_builder:
-  max_core_size: 200
-  min_connections: 1
-  max_connections: null
-  min_link_weight: 0
-  min_word_freq: 0
-  max_word_freq: null
-  collect_all: true
-  checkpoint:
-    enabled: true
-    interval: 10
-  output:
-    format: csv
-    include_all: true
-    show_marks: true
-  mark_dicts:
-    enabled: true
-    use_all: true
-    files: []
+  max_freq: 10000000
+  min_freq: 1000
   mark_groups:
     enabled: true
     groups:
